@@ -1,0 +1,21 @@
+# Environment variables
+api_key.env
+.env
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+
+# Model files
+models/stacking_model.pkl
+
+# Data files
+data/analyzed_comments.csv
+
+# Streamlit
+.streamlit/
